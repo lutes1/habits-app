@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "group:CommonUI">
+   </FileRef>
+   <FileRef
+      location = "group:Shared">
+   </FileRef>
+   <FileRef
+      location = "group:Domain">
+   </FileRef>
+   <FileRef
+      location = "group:Data">
+   </FileRef>
+   <FileRef
+      location = "group:Core">
+   </FileRef>
+   <FileRef
+      location = "group:HabitsApp/Habits.xcodeproj">
+   </FileRef>
+   <Group
+      location = "group:ci_scripts"
+      name = "ci_scripts">
+      <FileRef
+         location = "group:ci_post_clone.sh">
+      </FileRef>
+   </Group>
+</Workspace>

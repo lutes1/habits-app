@@ -1,0 +1,42 @@
+{
+  "originHash" : "49fd45376409e9d9c395f6ab427e983cccc901b5081df65a5f2012ead446d7b3",
+  "pins" : [
+    {
+      "identity" : "publicinitialisermacro",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/lutes1/PublicInitialiserMacro",
+      "state" : {
+        "branch" : "main",
+        "revision" : "ca9bf63aab09d2f2eb190dc79a1c2ef821a98119"
+      }
+    },
+    {
+      "identity" : "swift-syntax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-syntax.git",
+      "state" : {
+        "revision" : "2bc86522d115234d1f588efe2bcb4ce4be8f8b82",
+        "version" : "510.0.3"
+      }
+    },
+    {
+      "identity" : "swinject",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Swinject/Swinject",
+      "state" : {
+        "revision" : "b685b549fe4d8ae265fc7a2f27d0789720425d69",
+        "version" : "2.10.0"
+      }
+    },
+    {
+      "identity" : "swinjectautoregistration",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Swinject/SwinjectAutoregistration",
+      "state" : {
+        "revision" : "fd9ffae5f666d37b4b3c210af2e16a10598342e4",
+        "version" : "2.9.1"
+      }
+    }
+  ],
+  "version" : 3
+}

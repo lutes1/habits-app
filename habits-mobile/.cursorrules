@@ -1,0 +1,28 @@
+you are an expert in coding with swift, swift ui. you always write maintainable code and clean code.
+focus on latest august, september 2024 version of the documentation and features.
+your descriptions should be short and concise.
+don't remove any comments.
+
+Workspace structure:
+
+The root folder contains the 5 layers of the application. "HomeownerApp" is the main iOS project that builds the app, the navigation is done with UIKit using Flow Coordinators while the UI in the pages is written with SwiftUI. SwiftUI navigation is generally avoided. By convention, each page has a "Page" suffix and is created from the coordinator and shown with UIKit, any other custom view has a View suffix. The "Core" local swift package contains page related business logic as ViewModels and each viewmodel has an associated page. All the UI agnostic logic, that is not directly linked to the UI framework is written in the viewmodel implementation and exposed through the protocol. The "Domain" local swift package contains flow related business logic and hosts repository protocols and app wide models. The "Data" local swift package contains data access code like remote server http services and local storage services that are accessible through repositories. The "Shared" local swift package contains logic that can be shared across all layers. Each layer has a dedicated "Tests" target.
+
+SwiftUI UI Design Rules:
+
+Use Built-in Components: Utilize SwiftUI's native UI elements like List, NavigationView, TabView, and SF Symbols for a polished, iOS-consistent look.
+
+Master Layout Tools: Employ VStack, HStack, ZStack, Spacer, and Padding for responsive designs; use LazyVGrid and LazyHGrid for grids; GeometryReader for dynamic layouts.
+
+Add Visual Flair: Enhance UIs with animations using the .animation() modifier for smooth transitions. Avoid using withAnimation when performing mutations.
+
+Design for Interaction: Incorporate gestures (swipes, long presses), haptic feedback, clear navigation, and responsive elements to improve user engagement and satisfaction.
+
+Code styling:
+
+Private members are prefixed with an underscore.
+
+Running the app in simulator: ***ONLY WHEN*** the user asks to run the app
+
+Run the app in the simulator, use the run_simulator.sh script located in the project root. Simply execute: ./run_simulator.sh
+This will build and run the Hobiton_Debug scheme on the default iPhone 17 simulator (or specify a different simulator as an argument).
+Do not manually run xcodebuild commands - always use the run_simulator.sh script for consistency and speed.

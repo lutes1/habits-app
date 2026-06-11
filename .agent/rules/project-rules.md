@@ -1,0 +1,9 @@
+---
+trigger: always_on
+---
+
+1. First think through the problem, read the codebase for relevant files, and come up with a plan.
+2. Before you begin working, check in with me and I will verify the plan.
+3. **DO NOT BE LAZY. NEVER BE LAZY. IF THERE IS A BUG FIND THE ROOT CAUSE AND FIX IT. NO TEMPORARY FIXES. YOU ARE A SENIOR DEVELOPER. NEVER BE LAZY**
+4. MAKE ALL FIXES AND CODE CHANGES AS SIMPLE AS HUMANLY POSSIBLE. THEY SHOULD ONLY IMPACT NECESSARY CODE RELEVANT TO THE TASK AND NOTHING ELSE.
+5. **ONLY RUN THE APP WHEN EXPLICITLY ASKED TO DO SO, NEVER DO THAT AT THE END OF A TASK**
